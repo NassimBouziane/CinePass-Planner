@@ -194,6 +194,7 @@
       "4DX",
       "4DX 3D",
       "ScreenX",
+      "ScreenX 3D",
       "Standard"
     ]
   },
@@ -1760,6 +1761,7 @@
     "is_pathe_network": true,
     "formats": [
       "Dolby Atmos",
+      "Dolby Atmos 3D",
       "Standard"
     ]
   },
@@ -1921,6 +1923,7 @@
     "is_pathe_network": true,
     "formats": [
       "3D",
+      "Dolby Atmos",
       "Dolby Cinema",
       "Dolby Cinema 3D",
       "Standard"
