@@ -263,6 +263,7 @@
       "4DX",
       "4DX 3D",
       "Dolby Atmos",
+      "Dolby Atmos 3D",
       "Standard"
     ]
   },
@@ -421,6 +422,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "IMAX",
       "IMAX 3D",
       "Standard"
@@ -437,6 +439,7 @@
     "accepts_under26": true,
     "is_pathe_network": false,
     "formats": [
+      "Dolby Atmos",
       "Standard"
     ]
   },
@@ -504,6 +507,7 @@
       "4DX",
       "4DX 3D",
       "Dolby Atmos",
+      "Dolby Atmos 3D",
       "Standard"
     ]
   },
@@ -569,6 +573,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "Standard"
     ]
   },
@@ -599,6 +604,8 @@
     "is_pathe_network": true,
     "formats": [
       "3D",
+      "Dolby Atmos",
+      "Dolby Atmos 3D",
       "Standard"
     ]
   },
@@ -703,6 +710,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "Standard"
     ]
   },
@@ -771,6 +779,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "Dolby Cinema",
       "Dolby Cinema 3D",
       "Standard"
@@ -787,6 +796,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "4DX",
       "4DX 3D",
       "IMAX",
@@ -894,7 +904,9 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "Dolby Atmos",
+      "Dolby Atmos 3D",
       "Standard"
     ]
   },
@@ -1671,6 +1683,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "IMAX",
       "IMAX 3D",
       "Standard"
@@ -1770,6 +1783,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "Dolby Atmos",
       "Dolby Atmos 3D",
       "Standard"
@@ -1786,6 +1800,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "Dolby Atmos",
       "Standard"
     ]
@@ -1819,6 +1834,7 @@
     "accepts_under26": true,
     "is_pathe_network": true,
     "formats": [
+      "3D",
       "4DX",
       "4DX 3D",
       "Standard"
@@ -2015,6 +2031,7 @@
       "4DX",
       "4DX 3D",
       "Dolby Atmos",
+      "Dolby Atmos 3D",
       "IMAX",
       "IMAX 3D",
       "Standard"

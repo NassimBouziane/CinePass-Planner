@@ -27,7 +27,7 @@
   "A Scene at the Sea": {
     "user_rating": 4.0,
     "press_rating": 3.6,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "A Swedish Love Story": {
     "user_rating": 3.6,
@@ -45,7 +45,7 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Aftersun": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": 4.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -55,9 +55,9 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Akira": {
-    "user_rating": 4.1,
+    "user_rating": 4.2,
     "press_rating": null,
-    "updated_at": "2026-11-14T13:21:19.075248+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Alice comedies 2": {
     "user_rating": 3.1,
@@ -182,7 +182,7 @@
   "Blow Out": {
     "user_rating": 3.9,
     "press_rating": 4.0,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Blow Up": {
     "user_rating": 3.7,
@@ -257,7 +257,7 @@
   "Carmen, l’oiseau rebelle": {
     "user_rating": null,
     "press_rating": null,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Cars": {
     "user_rating": 3.9,
@@ -267,12 +267,12 @@
   "Casablanca": {
     "user_rating": 4.3,
     "press_rating": 4.4,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Casino": {
-    "user_rating": 4.3,
-    "press_rating": 4.4,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "user_rating": 4.1,
+    "press_rating": 3.9,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Certains l'aiment chaud": {
     "user_rating": 4.2,
@@ -282,7 +282,7 @@
   "Ceux qui tiennent la laisse": {
     "user_rating": null,
     "press_rating": null,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Chantons sous la pluie": {
     "user_rating": 4.3,
@@ -297,15 +297,15 @@
   "Chien bleu et autres belles histoires de l'école des loisirs": {
     "user_rating": 2.8,
     "press_rating": 2.7,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Chinatown": {
     "user_rating": 4.1,
     "press_rating": 4.5,
-    "updated_at": "2026-10-16T15:07:17.636810+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Chungking Express": {
-    "user_rating": 4.0,
+    "user_rating": 4.1,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -322,7 +322,7 @@
   "Citizen Kane": {
     "user_rating": 4.3,
     "press_rating": 4.8,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Clayface": {
     "user_rating": 3.8,
@@ -337,7 +337,7 @@
   "Collatéral": {
     "user_rating": 4.0,
     "press_rating": 4.4,
-    "updated_at": "2026-10-27T04:56:48.093713+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Congo Boy": {
     "user_rating": 4.1,
@@ -375,9 +375,9 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Cutter's way (la blessure)": {
-    "user_rating": 3.1,
+    "user_rating": 3.2,
     "press_rating": null,
-    "updated_at": "2026-10-16T15:07:17.636810+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "De Gaulle": {
     "user_rating": 3.1,
@@ -455,14 +455,14 @@
     "updated_at": "2026-11-03T06:37:46.487539+00:00"
   },
   "Docteur Folamour": {
-    "user_rating": 4.1,
+    "user_rating": 4.2,
     "press_rating": 4.6,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Doraemon et le Château sous-marin": {
     "user_rating": 3.1,
     "press_rating": 3.2,
-    "updated_at": "2026-10-16T15:07:17.636810+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Dounia et la princesse d’Alep": {
     "user_rating": 3.7,
@@ -475,7 +475,7 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Du fioul dans les artères": {
-    "user_rating": 4.2,
+    "user_rating": 4.1,
     "press_rating": 3.9,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -492,7 +492,7 @@
   "Détective Conan : L'Ange déchu de l'asphalte": {
     "user_rating": 3.2,
     "press_rating": null,
-    "updated_at": "2026-11-07T12:49:36.884306+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Elena": {
     "user_rating": 3.6,
@@ -542,7 +542,7 @@
   "Et pour quelques dollars de plus": {
     "user_rating": 4.3,
     "press_rating": 3.7,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Eternal Sunshine of the Spotless Mind": {
     "user_rating": 4.2,
@@ -550,8 +550,8 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Everybody Digs Bill Evans": {
-    "user_rating": null,
-    "press_rating": null,
+    "user_rating": 3.6,
+    "press_rating": 3.5,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Eyes Wide Shut": {
@@ -605,19 +605,19 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Fini de rire ! L'humour politique au garde-à-vous ?": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": 2.7,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
   "Fjord": {
-    "user_rating": 3.9,
+    "user_rating": 4.0,
     "press_rating": 4.0,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
   "Flush": {
     "user_rating": 3.4,
     "press_rating": 3.3,
-    "updated_at": "2026-11-03T06:37:46.487539+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Freaks": {
     "user_rating": 3.9,
@@ -665,7 +665,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Hair, Paper, Water...": {
-    "user_rating": 3.9,
+    "user_rating": 3.8,
     "press_rating": 3.6,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
@@ -675,7 +675,7 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Haute solitude, Jean Zay prisonnier politique": {
-    "user_rating": 3.2,
+    "user_rating": 3.1,
     "press_rating": 3.3,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
@@ -687,7 +687,7 @@
   "Heat": {
     "user_rating": 4.3,
     "press_rating": 3.2,
-    "updated_at": "2026-11-17T07:44:19.695914+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Her Private Hell": {
     "user_rating": 1.6,
@@ -777,7 +777,7 @@
   "Intouchables": {
     "user_rating": 4.4,
     "press_rating": 3.7,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Irish Travellers": {
     "user_rating": 3.9,
@@ -790,7 +790,7 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "J'ai rencontré le Diable": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": 4.2,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -825,9 +825,9 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Jim Queen": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": 4.1,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Jours d'amour": {
     "user_rating": 2.8,
@@ -932,7 +932,7 @@
   "L'Impasse": {
     "user_rating": 4.3,
     "press_rating": 4.8,
-    "updated_at": "2026-11-24T10:07:30.898418+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "L'Impossible Monsieur Bébé": {
     "user_rating": 3.8,
@@ -940,9 +940,9 @@
     "updated_at": "2026-10-24T10:44:06.952661+00:00"
   },
   "L'Inconnu du Nord-Express": {
-    "user_rating": 4.0,
+    "user_rating": 4.1,
     "press_rating": 4.8,
-    "updated_at": "2026-10-16T15:07:17.636810+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "L'Inconnue": {
     "user_rating": 2.7,
@@ -1145,14 +1145,14 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "La Mort aux trousses": {
-    "user_rating": 4.3,
+    "user_rating": 4.4,
     "press_rating": 4.6,
-    "updated_at": "2026-10-24T10:44:06.952661+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "La Nuit du chasseur": {
     "user_rating": 4.3,
     "press_rating": 5.0,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "La Pat' Patrouille : Le film mission Dino": {
     "user_rating": 3.1,
@@ -1210,7 +1210,7 @@
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
   "La libertad doble": {
-    "user_rating": 2.3,
+    "user_rating": 2.4,
     "press_rating": 3.6,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -1232,7 +1232,7 @@
   "Le Bon, la brute et le truand": {
     "user_rating": 4.5,
     "press_rating": 4.1,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Bonheur": {
     "user_rating": 3.9,
@@ -1255,9 +1255,9 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Le Chant des forêts": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": 3.8,
-    "updated_at": "2026-10-24T10:44:06.952661+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Chant des oliviers": {
     "user_rating": 3.8,
@@ -1317,7 +1317,7 @@
   "Le Grand Méchant Renard et autres contes": {
     "user_rating": 4.2,
     "press_rating": 4.0,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Grand dessin des anges- Les plus belles histoires de Quentin Blake": {
     "user_rating": null,
@@ -1345,7 +1345,7 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Le Jour de son retour": {
-    "user_rating": 2.9,
+    "user_rating": 3.0,
     "press_rating": 3.7,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
@@ -1390,19 +1390,19 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Le Mépris": {
-    "user_rating": 3.4,
+    "user_rating": 3.5,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Le Parrain": {
     "user_rating": 4.5,
-    "press_rating": 4.6,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "press_rating": 4.7,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Petit monde de Leo: 5 contes de Lionni": {
     "user_rating": 3.0,
     "press_rating": 4.5,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Peuple Loup": {
     "user_rating": 4.3,
@@ -1427,7 +1427,7 @@
   "Le Robot Sauvage": {
     "user_rating": 4.4,
     "press_rating": 3.8,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Roi Lion": {
     "user_rating": 4.5,
@@ -1435,7 +1435,7 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Le Royaume des requins": {
-    "user_rating": 3.4,
+    "user_rating": 3.3,
     "press_rating": null,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
@@ -1462,10 +1462,10 @@
   "Les Affranchis": {
     "user_rating": 4.5,
     "press_rating": 5.0,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Les Anges déchus": {
-    "user_rating": 3.8,
+    "user_rating": 3.9,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -1535,9 +1535,9 @@
     "updated_at": "2026-12-01T15:11:41.187006+00:00"
   },
   "Les Recommencements": {
-    "user_rating": 4.1,
+    "user_rating": 4.0,
     "press_rating": 3.8,
-    "updated_at": "2026-12-05T15:28:08.840608+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Les Roches Rouges": {
     "user_rating": 2.7,
@@ -1575,7 +1575,7 @@
     "updated_at": "2026-11-21T14:30:02.480032+00:00"
   },
   "Linda veut du poulet !": {
-    "user_rating": 3.8,
+    "user_rating": 3.9,
     "press_rating": 4.1,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
@@ -1602,7 +1602,7 @@
   "Low Expectations": {
     "user_rating": 3.3,
     "press_rating": 3.2,
-    "updated_at": "2026-12-05T15:28:08.840608+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Léviathan": {
     "user_rating": 4.0,
@@ -1675,7 +1675,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Marie Madeleine": {
-    "user_rating": 3.6,
+    "user_rating": 3.7,
     "press_rating": 3.7,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
@@ -1720,9 +1720,9 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Mikusu Modan": {
-    "user_rating": 3.4,
+    "user_rating": 3.3,
     "press_rating": 2.8,
-    "updated_at": "2026-10-24T10:44:06.952661+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Millenium : Les hommes qui n’aimaient pas les femmes": {
     "user_rating": 4.0,
@@ -1870,9 +1870,9 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Nowhere": {
-    "user_rating": 3.2,
-    "press_rating": 3.4,
-    "updated_at": "2026-11-03T06:37:46.487539+00:00"
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Obsession": {
     "user_rating": 3.9,
@@ -1885,7 +1885,7 @@
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
   "Old Boy": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": 4.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -1920,14 +1920,14 @@
     "updated_at": "2026-10-24T10:44:06.952661+00:00"
   },
   "Papa où t'es ?": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": 3.1,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
   "Paprika": {
     "user_rating": 3.8,
     "press_rating": 3.9,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Pat et Mat : un dernier tour de vis": {
     "user_rating": 3.1,
@@ -1975,7 +1975,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Pierrot le Fou": {
-    "user_rating": 3.5,
+    "user_rating": 3.6,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -2015,9 +2015,9 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Predator": {
-    "user_rating": 3.9,
+    "user_rating": 2.0,
     "press_rating": 2.5,
-    "updated_at": "2026-10-16T15:07:17.636810+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Pressure": {
     "user_rating": 4.0,
@@ -2025,7 +2025,7 @@
     "updated_at": "2026-10-31T12:05:52.369827+00:00"
   },
   "Primetime": {
-    "user_rating": 3.0,
+    "user_rating": 3.1,
     "press_rating": 3.2,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
@@ -2040,9 +2040,9 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Quand passent les cigognes": {
-    "user_rating": 4.3,
+    "user_rating": 4.4,
     "press_rating": 4.2,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Quatre nuits d'un rêveur": {
     "user_rating": 3.4,
@@ -2107,7 +2107,7 @@
   "Requiem for a Dream": {
     "user_rating": 4.2,
     "press_rating": 4.0,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Resident Evil": {
     "user_rating": 3.8,
@@ -2127,7 +2127,7 @@
   "Retour vers le futur": {
     "user_rating": 4.5,
     "press_rating": 3.6,
-    "updated_at": "2026-11-10T07:13:14.621419+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Rio Bravo": {
     "user_rating": 4.1,
@@ -2182,7 +2182,7 @@
   "Sanguine": {
     "user_rating": 3.2,
     "press_rating": 3.1,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Scarface": {
     "user_rating": 4.3,
@@ -2192,7 +2192,7 @@
   "Secrets et mensonges": {
     "user_rating": 3.9,
     "press_rating": null,
-    "updated_at": "2026-11-21T14:30:02.480032+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Sept promenades avec Mark Brown": {
     "user_rating": 3.5,
@@ -2212,7 +2212,7 @@
   "Seven": {
     "user_rating": 4.5,
     "press_rating": 3.6,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Sham": {
     "user_rating": 4.0,
@@ -2225,12 +2225,12 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Shaun le Mouton : La Bêêête d'Halloween": {
-    "user_rating": 3.9,
+    "user_rating": 4.0,
     "press_rating": 4.0,
     "updated_at": "2026-12-12T21:56:16.331418+00:00"
   },
   "Shining": {
-    "user_rating": 4.3,
+    "user_rating": 4.4,
     "press_rating": 4.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -2315,7 +2315,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Sueurs froides": {
-    "user_rating": 4.3,
+    "user_rating": 4.4,
     "press_rating": 3.8,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -2422,7 +2422,7 @@
   "Trainspotting": {
     "user_rating": 4.1,
     "press_rating": 3.4,
-    "updated_at": "2026-12-05T15:28:08.840608+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Treat Me Like Your Mother": {
     "user_rating": null,
@@ -2532,10 +2532,10 @@
   "Vive l'amour": {
     "user_rating": 3.6,
     "press_rating": null,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Vivre sa vie: Film en douze tableaux": {
-    "user_rating": 3.9,
+    "user_rating": 4.0,
     "press_rating": 5.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -2745,9 +2745,9 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Nos années sauvages": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": null,
-    "updated_at": "2026-12-02T01:57:33.635156+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Il était une fois la révolution": {
     "user_rating": 4.2,
@@ -2757,7 +2757,7 @@
   "Happy Together": {
     "user_rating": 3.8,
     "press_rating": null,
-    "updated_at": "2026-12-02T01:57:33.635156+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Phantom of the paradise": {
     "user_rating": 4.0,
@@ -2765,14 +2765,14 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Black Swan": {
-    "user_rating": 4.1,
+    "user_rating": 4.2,
     "press_rating": 4.2,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Pulsions": {
     "user_rating": 3.7,
     "press_rating": 4.5,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "After Hours": {
     "user_rating": 3.9,
@@ -2797,7 +2797,7 @@
   "Apocalypse Now Final Cut": {
     "user_rating": 4.4,
     "press_rating": 4.8,
-    "updated_at": "2026-12-02T01:57:33.635156+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "La Princesse de Clèves": {
     "user_rating": 2.8,
@@ -2920,9 +2920,9 @@
     "updated_at": "2026-10-27T11:58:21.048519+00:00"
   },
   "Mamma Mia!": {
-    "user_rating": 3.3,
+    "user_rating": 3.4,
     "press_rating": 2.8,
-    "updated_at": "2026-10-27T11:58:21.048519+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "2 soeurs": {
     "user_rating": 3.4,
@@ -3037,7 +3037,7 @@
   "Un pays qui se tient sage": {
     "user_rating": 4.0,
     "press_rating": 3.8,
-    "updated_at": "2026-11-10T14:04:19.297841+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Yi Yi": {
     "user_rating": 4.0,
@@ -3050,9 +3050,9 @@
     "updated_at": "2026-11-03T13:25:14.962631+00:00"
   },
   "Millennium Mambo": {
-    "user_rating": 3.5,
+    "user_rating": 3.6,
     "press_rating": 4.1,
-    "updated_at": "2026-11-03T13:25:14.962631+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "A Touch Of Zen": {
     "user_rating": 3.9,
@@ -3100,9 +3100,9 @@
     "updated_at": "2026-10-20T09:38:12.554327+00:00"
   },
   "La Grande Vadrouille": {
-    "user_rating": 4.3,
+    "user_rating": 4.4,
     "press_rating": 3.8,
-    "updated_at": "2026-10-20T09:38:12.554329+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Rome, ville ouverte": {
     "user_rating": 4.0,
@@ -3122,7 +3122,7 @@
   "Un Condamné à mort s'est échappé": {
     "user_rating": 4.3,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Portier de nuit": {
     "user_rating": 3.4,
@@ -3207,7 +3207,7 @@
   "La Belle année": {
     "user_rating": null,
     "press_rating": null,
-    "updated_at": "2026-10-27T11:58:21.048519+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "La Bola Negra": {
     "user_rating": null,
@@ -3230,14 +3230,14 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Le Printemps vint en riant": {
-    "user_rating": 2.5,
+    "user_rating": 2.6,
     "press_rating": null,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Le Temps des animaux": {
     "user_rating": null,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Leaving Amerika": {
     "user_rating": 3.0,
@@ -3280,7 +3280,7 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Peking Opera Blues": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": null,
     "updated_at": "2026-12-09T06:18:57.189508+00:00"
   },
@@ -3315,7 +3315,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Gabin": {
-    "user_rating": 3.9,
+    "user_rating": 4.0,
     "press_rating": 4.0,
     "updated_at": "2026-12-09T06:18:57.189508+00:00"
   },
@@ -3325,9 +3325,9 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Freddy - Chapitre 1 : Les Griffes de la Nuit": {
-    "user_rating": 3.6,
+    "user_rating": 3.7,
     "press_rating": null,
-    "updated_at": "2026-10-27T04:56:47.849184+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Hôtel Transylvanie": {
     "user_rating": 3.7,
@@ -3405,9 +3405,9 @@
     "updated_at": "2026-10-27T04:56:47.849235+00:00"
   },
   "La Famille Addams": {
-    "user_rating": 3.8,
+    "user_rating": 2.9,
     "press_rating": 2.7,
-    "updated_at": "2026-11-03T06:37:46.487539+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Conjuring 2 : Le Cas Enfield": {
     "user_rating": 4.1,
@@ -3445,8 +3445,8 @@
     "updated_at": "2026-10-27T04:56:47.849255+00:00"
   },
   "Charlie et la chocolaterie": {
-    "user_rating": 3.5,
-    "press_rating": 3.0,
+    "user_rating": 3.9,
+    "press_rating": 4.0,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Matrix": {
@@ -3472,7 +3472,7 @@
   "Mon voisin Totoro": {
     "user_rating": 4.3,
     "press_rating": 4.4,
-    "updated_at": "2026-10-27T04:56:47.849267+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Sirocco et le royaume des courants d'air": {
     "user_rating": 4.1,
@@ -3522,7 +3522,7 @@
   "Evil Dead 2": {
     "user_rating": 3.6,
     "press_rating": null,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Metropolis": {
     "user_rating": 3.6,
@@ -3532,17 +3532,17 @@
   "Pour une poignée de dollars": {
     "user_rating": 4.2,
     "press_rating": 2.6,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Pulp Fiction": {
     "user_rating": 4.5,
     "press_rating": 4.4,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Carrie au bal du diable": {
     "user_rating": 3.8,
     "press_rating": 4.3,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "The Rocky Horror Picture Show": {
     "user_rating": 3.8,
@@ -3572,7 +3572,7 @@
   "Donnie Darko": {
     "user_rating": 4.0,
     "press_rating": 3.9,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Parfum de la carotte": {
     "user_rating": 3.7,
@@ -3727,7 +3727,7 @@
   "The Chaser": {
     "user_rating": 4.2,
     "press_rating": 4.1,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Dracula": {
     "user_rating": 4.1,
@@ -3767,7 +3767,7 @@
   "Misery": {
     "user_rating": 4.1,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Creepshow": {
     "user_rating": 3.1,
@@ -3842,7 +3842,7 @@
   "Green Room": {
     "user_rating": 3.1,
     "press_rating": 3.7,
-    "updated_at": "2026-10-27T04:56:47.849408+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Gremlins": {
     "user_rating": 4.0,
@@ -4055,7 +4055,7 @@
     "updated_at": "2026-10-27T04:56:47.849490+00:00"
   },
   "West Side Story": {
-    "user_rating": 4.0,
+    "user_rating": 4.1,
     "press_rating": 4.5,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
@@ -4130,8 +4130,8 @@
     "updated_at": "2026-10-27T04:56:48.093713+00:00"
   },
   "Barça Zou": {
-    "user_rating": null,
-    "press_rating": null,
+    "user_rating": 3.5,
+    "press_rating": 3.4,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Cattle Run": {
@@ -4215,7 +4215,7 @@
     "updated_at": "2026-10-27T04:56:48.093713+00:00"
   },
   "Jupiter": {
-    "user_rating": 3.6,
+    "user_rating": 3.7,
     "press_rating": 3.4,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -4235,7 +4235,7 @@
     "updated_at": "2026-12-01T15:11:41.187006+00:00"
   },
   "Le Merveilleux hiver de Tom le chat": {
-    "user_rating": 3.3,
+    "user_rating": 3.2,
     "press_rating": 3.3,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -4280,7 +4280,7 @@
     "updated_at": "2026-10-27T04:56:48.093713+00:00"
   },
   "Mon fils président": {
-    "user_rating": 3.7,
+    "user_rating": 3.6,
     "press_rating": 2.8,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -4485,9 +4485,9 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Ghost Dog: la voie du samourai": {
-    "user_rating": 3.7,
-    "press_rating": 4.0,
-    "updated_at": "2026-11-03T06:37:46.230062+00:00"
+    "user_rating": 3.8,
+    "press_rating": 4.1,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Panique à Noël ": {
     "user_rating": 3.2,
@@ -4562,7 +4562,7 @@
   "Huit et demi": {
     "user_rating": 4.0,
     "press_rating": 3.2,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "L'Idéaliste": {
     "user_rating": 3.7,
@@ -4577,7 +4577,7 @@
   "As Tears Go By - Ainsi vont les larmes": {
     "user_rating": 3.8,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Monsieur Klein": {
     "user_rating": 3.9,
@@ -4587,7 +4587,7 @@
   "L'Aurore": {
     "user_rating": 4.1,
     "press_rating": 5.0,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Alice dans les villes": {
     "user_rating": 4.0,
@@ -4597,17 +4597,17 @@
   "Fight Club": {
     "user_rating": 4.5,
     "press_rating": 2.7,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Les Tueurs": {
     "user_rating": 4.1,
     "press_rating": 4.0,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "La Soif du mal": {
     "user_rating": 4.0,
     "press_rating": 4.8,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "La Bataille d'Alger": {
     "user_rating": 4.2,
@@ -4657,7 +4657,7 @@
   "Ange": {
     "user_rating": 4.1,
     "press_rating": 5.0,
-    "updated_at": "2026-11-17T07:44:19.695914+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "La Scandaleuse de Berlin": {
     "user_rating": 3.9,
@@ -4690,12 +4690,12 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "New York 1997": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": null,
-    "updated_at": "2026-11-17T07:44:19.695914+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "If....": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": 5.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -4740,12 +4740,12 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Pusher 2 - Du sang sur les mains": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": 4.7,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Le Troisième homme": {
-    "user_rating": 4.0,
+    "user_rating": 4.1,
     "press_rating": 4.6,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -4795,9 +4795,9 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Quand Harry rencontre Sally": {
-    "user_rating": 3.8,
+    "user_rating": 3.9,
     "press_rating": null,
-    "updated_at": "2026-11-03T06:37:46.230198+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "L'Invasion des profanateurs de sépultures": {
     "user_rating": 3.9,
@@ -4962,7 +4962,7 @@
   "Forrest Gump": {
     "user_rating": 4.6,
     "press_rating": 2.6,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Pacte des loups": {
     "user_rating": 3.3,
@@ -5035,8 +5035,8 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Changer l'eau des fleurs": {
-    "user_rating": null,
-    "press_rating": 3.6,
+    "user_rating": 4.1,
+    "press_rating": 3.3,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Club Kid": {
@@ -5045,7 +5045,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Comment braquer une banque": {
-    "user_rating": 3.2,
+    "user_rating": 3.1,
     "press_rating": 2.7,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -5160,8 +5160,8 @@
     "updated_at": "2026-11-10T07:13:14.621419+00:00"
   },
   "Nina Roza": {
-    "user_rating": null,
-    "press_rating": null,
+    "user_rating": 3.3,
+    "press_rating": 3.1,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Peppa fête Noël": {
@@ -5197,7 +5197,7 @@
   "Route Algéricaine": {
     "user_rating": null,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Scene": {
     "user_rating": 3.0,
@@ -5205,7 +5205,7 @@
     "updated_at": "2026-11-24T10:07:30.898418+00:00"
   },
   "Scrooge": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": 2.4,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -5230,7 +5230,7 @@
     "updated_at": "2026-11-10T07:13:14.621419+00:00"
   },
   "Un peu avant minuit": {
-    "user_rating": 3.1,
+    "user_rating": 3.2,
     "press_rating": 3.6,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -5250,9 +5250,9 @@
     "updated_at": "2026-11-10T07:13:14.621419+00:00"
   },
   "Dune": {
-    "user_rating": 3.1,
+    "user_rating": 4.2,
     "press_rating": 4.0,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Marie Antoinette": {
     "user_rating": 3.3,
@@ -5262,10 +5262,10 @@
   "Dune : Deuxième Partie": {
     "user_rating": 4.4,
     "press_rating": 4.2,
-    "updated_at": "2026-11-17T07:44:19.695914+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Labyrinthe de Pan": {
-    "user_rating": 3.9,
+    "user_rating": 4.0,
     "press_rating": 3.9,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -5300,14 +5300,14 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Dirty Dancing": {
-    "user_rating": 3.6,
+    "user_rating": 3.7,
     "press_rating": null,
-    "updated_at": "2026-11-17T07:44:19.695914+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "On vous croit": {
-    "user_rating": 4.1,
+    "user_rating": 4.2,
     "press_rating": 4.0,
-    "updated_at": "2026-11-17T07:44:19.695914+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Vampire humaniste cherche suicidaire consentant": {
     "user_rating": 3.9,
@@ -5320,7 +5320,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "L’Arabe": {
-    "user_rating": 3.9,
+    "user_rating": 3.8,
     "press_rating": 3.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -5382,12 +5382,12 @@
   "Nous nous sommes tant aimés !": {
     "user_rating": 4.1,
     "press_rating": 5.0,
-    "updated_at": "2026-11-24T09:39:44.888079+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Le Secret de Brokeback Mountain": {
     "user_rating": 4.0,
     "press_rating": 4.4,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "La Vague": {
     "user_rating": 3.3,
@@ -5470,9 +5470,9 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Le Limier": {
-    "user_rating": 4.0,
+    "user_rating": 4.1,
     "press_rating": 4.4,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Magnolia": {
     "user_rating": 3.9,
@@ -5587,7 +5587,7 @@
   "Les Tontons flingueurs": {
     "user_rating": 4.3,
     "press_rating": 3.8,
-    "updated_at": "2026-11-10T07:13:14.426875+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "It’s Never Over, Jeff Buckley": {
     "user_rating": 3.4,
@@ -5775,7 +5775,7 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Pierre ou les ambiguïtés": {
-    "user_rating": 2.9,
+    "user_rating": 3.0,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -5917,7 +5917,7 @@
   "Les Dents de la Mer": {
     "user_rating": 4.0,
     "press_rating": 3.2,
-    "updated_at": "2026-11-17T07:44:19.524486+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Music Box": {
     "user_rating": 3.9,
@@ -6085,9 +6085,9 @@
     "updated_at": "2026-11-17T07:44:19.524527+00:00"
   },
   "O'Brother": {
-    "user_rating": 3.8,
+    "user_rating": 3.9,
     "press_rating": 4.0,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "3 Billboards, Les Panneaux de la vengeance": {
     "user_rating": 4.2,
@@ -6175,12 +6175,12 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Ad Astra": {
-    "user_rating": 3.2,
+    "user_rating": 3.3,
     "press_rating": 4.4,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Two Lovers": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": 4.4,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -6205,9 +6205,9 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "The Immigrant": {
-    "user_rating": 3.1,
+    "user_rating": 3.2,
     "press_rating": 3.7,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Nos soleils": {
     "user_rating": 3.6,
@@ -6360,7 +6360,7 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Astérix - Le Royaume de Nubie": {
-    "user_rating": 3.6,
+    "user_rating": 3.7,
     "press_rating": 3.1,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -6395,7 +6395,7 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Dernier coup de chapeau pour Capelito": {
-    "user_rating": 3.1,
+    "user_rating": 3.2,
     "press_rating": 3.8,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -6470,7 +6470,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Le Chat chapeauté": {
-    "user_rating": null,
+    "user_rating": 3.2,
     "press_rating": 3.3,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -6555,8 +6555,8 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Tanger blues": {
-    "user_rating": null,
-    "press_rating": 1.0,
+    "user_rating": 2.5,
+    "press_rating": 1.1,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "The Exiles": {
@@ -6565,7 +6565,7 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Une femme comme Eva": {
-    "user_rating": 2.6,
+    "user_rating": 2.3,
     "press_rating": 3.6,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -6580,8 +6580,8 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Viendra la révolution": {
-    "user_rating": null,
-    "press_rating": 4.1,
+    "user_rating": 4.1,
+    "press_rating": 4.2,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Voir une femme": {
@@ -6600,7 +6600,7 @@
     "updated_at": "2026-11-17T07:44:19.695914+00:00"
   },
   "Les Nuits Fauves": {
-    "user_rating": 3.0,
+    "user_rating": 3.1,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -6620,7 +6620,7 @@
     "updated_at": "2026-11-24T09:39:44.717170+00:00"
   },
   "Beau travail": {
-    "user_rating": 3.4,
+    "user_rating": 3.5,
     "press_rating": 4.3,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
@@ -6657,7 +6657,7 @@
   "Rocky": {
     "user_rating": 4.1,
     "press_rating": 2.8,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "The Substance": {
     "user_rating": 3.6,
@@ -6827,17 +6827,17 @@
   "Rosemary's Baby": {
     "user_rating": 4.1,
     "press_rating": 4.9,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Her": {
     "user_rating": 4.1,
     "press_rating": 3.9,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Climax": {
     "user_rating": 3.3,
-    "press_rating": 3.5,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "press_rating": 3.6,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Ossos": {
     "user_rating": 3.5,
@@ -6860,7 +6860,7 @@
     "updated_at": "2026-11-24T09:39:44.717244+00:00"
   },
   "Les Amants du Pont-Neuf": {
-    "user_rating": 3.6,
+    "user_rating": 3.7,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -6892,7 +6892,7 @@
   "L'Inspecteur Harry": {
     "user_rating": 3.9,
     "press_rating": null,
-    "updated_at": "2026-11-24T09:39:44.717253+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Freda": {
     "user_rating": 3.8,
@@ -6955,9 +6955,9 @@
     "updated_at": "2026-11-24T09:39:44.717270+00:00"
   },
   "Rambo": {
-    "user_rating": 3.8,
-    "press_rating": null,
-    "updated_at": "2026-11-24T09:39:44.717271+00:00"
+    "user_rating": 3.4,
+    "press_rating": 2.6,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Et la vie continue": {
     "user_rating": 3.7,
@@ -7020,14 +7020,14 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Ardèche": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Avis de tempête": {
     "user_rating": null,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Billie, à la croisée des mondes": {
     "user_rating": 3.6,
@@ -7040,7 +7040,7 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Claude": {
-    "user_rating": 2.9,
+    "user_rating": 3.0,
     "press_rating": 3.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7085,7 +7085,7 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Le Lièvre": {
-    "user_rating": 3.6,
+    "user_rating": 3.7,
     "press_rating": 2.8,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7100,7 +7100,7 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Les Horizons disparus": {
-    "user_rating": 3.8,
+    "user_rating": 3.6,
     "press_rating": 3.9,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7120,12 +7120,12 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Mariage au goût d'orange": {
-    "user_rating": null,
-    "press_rating": null,
+    "user_rating": 3.2,
+    "press_rating": 3.9,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Merci d'être venu": {
-    "user_rating": 3.9,
+    "user_rating": 4.0,
     "press_rating": 4.4,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7147,7 +7147,7 @@
   "Regards sur le monde : Viva Argentina": {
     "user_rating": null,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Sans un mot": {
     "user_rating": null,
@@ -7205,7 +7205,7 @@
     "updated_at": "2026-12-01T15:11:40.941976+00:00"
   },
   "Behemoth!": {
-    "user_rating": 3.1,
+    "user_rating": 3.3,
     "press_rating": 3.2,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7227,7 +7227,7 @@
   "Les Ours gloutons au Pôle Nord": {
     "user_rating": 3.5,
     "press_rating": 3.3,
-    "updated_at": "2026-12-01T15:11:40.942288+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Michael": {
     "user_rating": 4.0,
@@ -7240,9 +7240,9 @@
     "updated_at": "2026-12-01T15:11:40.942292+00:00"
   },
   "Les 39 marches": {
-    "user_rating": 3.4,
-    "press_rating": null,
-    "updated_at": "2026-12-01T15:11:40.942294+00:00"
+    "user_rating": 4.0,
+    "press_rating": 5.0,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Elle et lui": {
     "user_rating": 4.0,
@@ -7277,7 +7277,7 @@
   "Le Crime De Monsieur Lange": {
     "user_rating": 3.7,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:40.942307+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Hier, aujourd'hui et demain": {
     "user_rating": 3.8,
@@ -7300,7 +7300,7 @@
     "updated_at": "2026-12-01T15:11:40.942315+00:00"
   },
   "La Vie est belle": {
-    "user_rating": 4.3,
+    "user_rating": 4.4,
     "press_rating": 5.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7310,7 +7310,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Furyo": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": 3.3,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7410,12 +7410,12 @@
     "updated_at": "2026-12-01T15:11:40.942355+00:00"
   },
   "27 ans et demi": {
-    "user_rating": 3.1,
-    "press_rating": 3.7,
+    "user_rating": 3.3,
+    "press_rating": 3.8,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Qui sera tué demain ?": {
-    "user_rating": 2.8,
+    "user_rating": 2.9,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7505,9 +7505,9 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Le Grinch": {
-    "user_rating": 2.7,
-    "press_rating": 3.0,
-    "updated_at": "2026-12-01T15:11:40.942393+00:00"
+    "user_rating": 3.5,
+    "press_rating": 3.1,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Rome désolée": {
     "user_rating": 2.6,
@@ -7545,9 +7545,9 @@
     "updated_at": "2026-12-01T15:11:40.942406+00:00"
   },
   "Le Festin de Babette": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": 4.0,
-    "updated_at": "2026-12-01T15:11:40.942408+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Escape From the 21st Century": {
     "user_rating": 3.5,
@@ -7677,7 +7677,7 @@
   "Une surprise pour Noël": {
     "user_rating": 3.5,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:40.942459+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Et au milieu coule une rivière": {
     "user_rating": 4.0,
@@ -7690,7 +7690,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Antarctique : Une aventure au cœur de la  banquise": {
-    "user_rating": null,
+    "user_rating": 3.0,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7780,9 +7780,9 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Ruy Blas (Comédie-Française)": {
-    "user_rating": null,
+    "user_rating": 3.5,
     "press_rating": null,
-    "updated_at": "2026-12-01T15:11:41.187006+00:00"
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Samson et Dalila (Metropolitan Opera)": {
     "user_rating": 3.1,
@@ -7800,7 +7800,7 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Spider-Man: \"Brand New\" Brand New Day": {
-    "user_rating": 3.8,
+    "user_rating": 3.9,
     "press_rating": null,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
@@ -7825,8 +7825,8 @@
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Trop chaud ! Le combat des Aînées pour le climat": {
-    "user_rating": null,
-    "press_rating": null,
+    "user_rating": 3.2,
+    "press_rating": 3.0,
     "updated_at": "2026-12-08T18:01:36.671452+00:00"
   },
   "Un jeu dangereux": {
@@ -7910,7 +7910,7 @@
     "updated_at": "2026-12-08T11:00:47.272323+00:00"
   },
   "Balto chien-loup, héros des neiges": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": null,
     "updated_at": "2026-12-08T11:00:47.272325+00:00"
   },
@@ -8080,7 +8080,7 @@
     "updated_at": "2026-12-08T11:00:47.272370+00:00"
   },
   "La Règle du jeu": {
-    "user_rating": 3.9,
+    "user_rating": 4.0,
     "press_rating": 5.0,
     "updated_at": "2026-12-08T11:00:47.272372+00:00"
   },
@@ -8210,7 +8210,7 @@
     "updated_at": "2026-12-08T11:00:47.272407+00:00"
   },
   "Ernest et Célestine en hiver": {
-    "user_rating": 3.9,
+    "user_rating": 3.8,
     "press_rating": 3.5,
     "updated_at": "2026-12-08T11:00:47.272408+00:00"
   },
@@ -8230,7 +8230,7 @@
     "updated_at": "2026-12-08T11:00:47.272412+00:00"
   },
   "Vampyr": {
-    "user_rating": 3.9,
+    "user_rating": 4.0,
     "press_rating": null,
     "updated_at": "2026-12-08T11:00:47.272413+00:00"
   },
@@ -8320,7 +8320,7 @@
     "updated_at": "2026-12-08T11:00:47.272437+00:00"
   },
   "En fanfare": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": 3.8,
     "updated_at": "2026-12-08T11:00:47.272439+00:00"
   },
@@ -8425,7 +8425,7 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Godzilla Minus Zero/Minus Color": {
-    "user_rating": null,
+    "user_rating": 3.3,
     "press_rating": null,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
@@ -8435,13 +8435,13 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Hot Spot": {
-    "user_rating": null,
-    "press_rating": null,
+    "user_rating": 2.2,
+    "press_rating": 2.4,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "I'm Still Kind of a Daydreamer": {
     "user_rating": null,
-    "press_rating": null,
+    "press_rating": 2.8,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Imposters": {
@@ -8500,7 +8500,7 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Le lac des cygnes (Opéra de Paris)": {
-    "user_rating": null,
+    "user_rating": 3.4,
     "press_rating": null,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
@@ -8520,7 +8520,7 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Munna Bhai M.B.B.S.": {
-    "user_rating": null,
+    "user_rating": 2.9,
     "press_rating": null,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
@@ -8588,5 +8588,485 @@
     "user_rating": null,
     "press_rating": null,
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
+  },
+  "Wildwood : La Prophétie de la forêt": {
+    "user_rating": 4.4,
+    "press_rating": 4.2,
+    "updated_at": "2026-12-15T03:06:02.250611+00:00"
+  },
+  "Le Pôle Express": {
+    "user_rating": 3.6,
+    "press_rating": 3.2,
+    "updated_at": "2026-12-15T03:06:02.250633+00:00"
+  },
+  "Montparnasse 19": {
+    "user_rating": 3.4,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250636+00:00"
+  },
+  "La Ciociara": {
+    "user_rating": 3.9,
+    "press_rating": 3.0,
+    "updated_at": "2026-12-15T03:06:02.250637+00:00"
+  },
+  "Sherlock Junior": {
+    "user_rating": 4.4,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250638+00:00"
+  },
+  "Timioche ": {
+    "user_rating": 3.8,
+    "press_rating": 3.3,
+    "updated_at": "2026-12-15T03:06:02.250640+00:00"
+  },
+  "Her Job": {
+    "user_rating": 3.4,
+    "press_rating": 3.6,
+    "updated_at": "2026-12-15T03:06:02.250641+00:00"
+  },
+  "La Famille indienne": {
+    "user_rating": 3.7,
+    "press_rating": 3.5,
+    "updated_at": "2026-12-15T03:06:02.250642+00:00"
+  },
+  "La Famille Asada": {
+    "user_rating": 4.1,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250644+00:00"
+  },
+  "Le Talentueux M. Ripley": {
+    "user_rating": 3.6,
+    "press_rating": 3.4,
+    "updated_at": "2026-12-15T03:06:02.250645+00:00"
+  },
+  "Bigamie": {
+    "user_rating": 3.8,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250646+00:00"
+  },
+  "Les Rivières": {
+    "user_rating": 3.8,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250648+00:00"
+  },
+  "JSA (Joint Security Area)": {
+    "user_rating": 4.2,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250649+00:00"
+  },
+  "Petits contes sous la neige": {
+    "user_rating": 3.8,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250650+00:00"
+  },
+  "Une histoire vraie": {
+    "user_rating": 4.0,
+    "press_rating": 4.2,
+    "updated_at": "2026-12-15T03:06:02.250652+00:00"
+  },
+  "Les Fleurs du soleil": {
+    "user_rating": 3.8,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250653+00:00"
+  },
+  "L'Homme qui voulut être roi": {
+    "user_rating": 4.0,
+    "press_rating": 5.0,
+    "updated_at": "2026-12-15T03:06:02.250654+00:00"
+  },
+  "Mes chers amis": {
+    "user_rating": 3.7,
+    "press_rating": 4.4,
+    "updated_at": "2026-12-15T03:06:02.250655+00:00"
+  },
+  "Quand passent les faisans": {
+    "user_rating": 3.5,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250657+00:00"
+  },
+  "Les Camarades": {
+    "user_rating": 4.1,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250658+00:00"
+  },
+  "Les Aventures fantastiques": {
+    "user_rating": 4.0,
+    "press_rating": 4.4,
+    "updated_at": "2026-12-15T03:06:02.250659+00:00"
+  },
+  "Alice par ci par là": {
+    "user_rating": 3.2,
+    "press_rating": 3.0,
+    "updated_at": "2026-12-15T03:06:02.250661+00:00"
+  },
+  "L'arbre, le maire et la médiathèque": {
+    "user_rating": 3.5,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250662+00:00"
+  },
+  "Un Ticket pour deux": {
+    "user_rating": 3.5,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250663+00:00"
+  },
+  "Eagle vs Shark": {
+    "user_rating": 3.4,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250665+00:00"
+  },
+  "Rendez-vous": {
+    "user_rating": 4.3,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250666+00:00"
+  },
+  "Control": {
+    "user_rating": 4.1,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250667+00:00"
+  },
+  "Noël blanc": {
+    "user_rating": 3.4,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250668+00:00"
+  },
+  "Love Actually": {
+    "user_rating": 3.9,
+    "press_rating": 3.0,
+    "updated_at": "2026-12-15T03:06:02.250669+00:00"
+  },
+  "Le Seigneur des anneaux : le retour du roi": {
+    "user_rating": 4.5,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250671+00:00"
+  },
+  "Arrietty le petit monde des chapardeurs": {
+    "user_rating": 4.1,
+    "press_rating": 3.7,
+    "updated_at": "2026-12-15T03:06:02.250672+00:00"
+  },
+  "À l'est de Shanghaï": {
+    "user_rating": 2.8,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250673+00:00"
+  },
+  "Gone Girl": {
+    "user_rating": 4.3,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250674+00:00"
+  },
+  "Les Grandes espérances": {
+    "user_rating": 3.9,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250676+00:00"
+  },
+  "The Skin Game": {
+    "user_rating": 2.3,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250677+00:00"
+  },
+  "Rebecca": {
+    "user_rating": 4.0,
+    "press_rating": 4.3,
+    "updated_at": "2026-12-15T03:06:02.250678+00:00"
+  },
+  "Lilith": {
+    "user_rating": 3.7,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250680+00:00"
+  },
+  "À l'américaine": {
+    "user_rating": 2.0,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250681+00:00"
+  },
+  "Lifeboat": {
+    "user_rating": 3.9,
+    "press_rating": 5.0,
+    "updated_at": "2026-12-15T03:06:02.250682+00:00"
+  },
+  "Conte d'hiver": {
+    "user_rating": 3.6,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250684+00:00"
+  },
+  "Brève Rencontre": {
+    "user_rating": 4.2,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250685+00:00"
+  },
+  "Sérénade à trois": {
+    "user_rating": 4.1,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250686+00:00"
+  },
+  "Le Pont de la rivière Kwaï": {
+    "user_rating": 4.1,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250688+00:00"
+  },
+  "La Main au collet": {
+    "user_rating": 3.9,
+    "press_rating": 5.0,
+    "updated_at": "2026-12-15T03:06:02.250700+00:00"
+  },
+  "Sicario": {
+    "user_rating": 4.0,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250702+00:00"
+  },
+  "Chantage": {
+    "user_rating": 3.5,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250705+00:00"
+  },
+  "L'Ombre d'un doute": {
+    "user_rating": 4.0,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250706+00:00"
+  },
+  "Haute pègre": {
+    "user_rating": 4.2,
+    "press_rating": 4.5,
+    "updated_at": "2026-12-15T03:06:02.250707+00:00"
+  },
+  "Enemy": {
+    "user_rating": 3.0,
+    "press_rating": 3.5,
+    "updated_at": "2026-12-15T03:06:02.250709+00:00"
+  },
+  "Moi, Pierre Rivière, ayant égorgé ma mère, ma soeur et mon frère": {
+    "user_rating": 3.7,
+    "press_rating": 4.5,
+    "updated_at": "2026-12-15T03:06:02.250710+00:00"
+  },
+  "Carlo Giuliani, Ragazzo": {
+    "user_rating": 3.4,
+    "press_rating": 3.4,
+    "updated_at": "2026-12-15T03:06:02.250711+00:00"
+  },
+  "L'école du bout du monde": {
+    "user_rating": 4.2,
+    "press_rating": 3.5,
+    "updated_at": "2026-12-15T03:06:02.250713+00:00"
+  },
+  "Wattstax": {
+    "user_rating": 4.1,
+    "press_rating": 5.0,
+    "updated_at": "2026-12-15T03:06:02.250714+00:00"
+  },
+  "Le Parrain, 2e partie": {
+    "user_rating": 4.5,
+    "press_rating": 4.7,
+    "updated_at": "2026-12-15T03:06:02.250715+00:00"
+  },
+  "Soudain l'été dernier": {
+    "user_rating": 3.9,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250717+00:00"
+  },
+  "Pillion": {
+    "user_rating": 3.7,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250718+00:00"
+  },
+  "Pour la suite du monde": {
+    "user_rating": 3.3,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250720+00:00"
+  },
+  "Ce que cette nature te dit": {
+    "user_rating": 3.0,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250721+00:00"
+  },
+  "Put Your Soul on Your Hand and Walk": {
+    "user_rating": 4.1,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250722+00:00"
+  },
+  "Ten": {
+    "user_rating": 3.7,
+    "press_rating": 4.1,
+    "updated_at": "2026-12-15T03:06:02.250724+00:00"
+  },
+  "90's": {
+    "user_rating": 4.0,
+    "press_rating": 3.9,
+    "updated_at": "2026-12-15T03:06:02.250725+00:00"
+  },
+  "Vermines": {
+    "user_rating": 3.5,
+    "press_rating": 3.6,
+    "updated_at": "2026-12-15T03:06:02.250726+00:00"
+  },
+  "Pirouette et le sapin de Noël": {
+    "user_rating": 2.9,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250727+00:00"
+  },
+  "Hamlet (Comédie-Française)": {
+    "user_rating": 3.5,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250729+00:00"
+  },
+  "Evil Dead Burn": {
+    "user_rating": 3.5,
+    "press_rating": 3.6,
+    "updated_at": "2026-12-15T03:06:02.250730+00:00"
+  },
+  "Frontière(s)": {
+    "user_rating": 2.3,
+    "press_rating": 2.1,
+    "updated_at": "2026-12-15T03:06:02.250732+00:00"
+  },
+  "The Witch": {
+    "user_rating": 2.9,
+    "press_rating": 3.9,
+    "updated_at": "2026-12-15T03:06:02.250733+00:00"
+  },
+  "The Hit Girls": {
+    "user_rating": 3.8,
+    "press_rating": 2.5,
+    "updated_at": "2026-12-15T03:06:02.250734+00:00"
+  },
+  "Interstellar": {
+    "user_rating": 4.5,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250735+00:00"
+  },
+  "Le Dîner de cons": {
+    "user_rating": 4.3,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250737+00:00"
+  },
+  "De la neige pour Noël": {
+    "user_rating": 3.5,
+    "press_rating": 3.3,
+    "updated_at": "2026-12-15T03:06:02.250738+00:00"
+  },
+  "Dobermann": {
+    "user_rating": 3.2,
+    "press_rating": 1.0,
+    "updated_at": "2026-12-15T03:06:02.250739+00:00"
+  },
+  "Mama": {
+    "user_rating": 3.5,
+    "press_rating": 3.0,
+    "updated_at": "2026-12-15T03:06:02.250740+00:00"
+  },
+  "Batman Begins": {
+    "user_rating": 4.1,
+    "press_rating": 3.7,
+    "updated_at": "2026-12-15T03:06:02.250742+00:00"
+  },
+  "Terrifier 2": {
+    "user_rating": 2.7,
+    "press_rating": 3.1,
+    "updated_at": "2026-12-15T03:06:02.250743+00:00"
+  },
+  "Grease": {
+    "user_rating": 3.7,
+    "press_rating": 2.4,
+    "updated_at": "2026-12-15T03:06:02.250744+00:00"
+  },
+  "L'Arme fatale": {
+    "user_rating": 4.0,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250746+00:00"
+  },
+  "Le Projet Blair Witch": {
+    "user_rating": 3.0,
+    "press_rating": 3.6,
+    "updated_at": "2026-12-15T03:06:02.250747+00:00"
+  },
+  "The Dark Knight, Le Chevalier Noir": {
+    "user_rating": 4.5,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250748+00:00"
+  },
+  "Ghost": {
+    "user_rating": 3.9,
+    "press_rating": 2.2,
+    "updated_at": "2026-12-15T03:06:02.250749+00:00"
+  },
+  "Superman": {
+    "user_rating": 3.6,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.250751+00:00"
+  },
+  "Le Discours d'un roi": {
+    "user_rating": 4.3,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-15T03:06:02.250752+00:00"
+  },
+  "Coup de foudre à Notting Hill": {
+    "user_rating": 3.6,
+    "press_rating": 3.9,
+    "updated_at": "2026-12-15T03:06:02.250753+00:00"
+  },
+  "Prisoners": {
+    "user_rating": 4.4,
+    "press_rating": 3.8,
+    "updated_at": "2026-12-15T03:06:02.250754+00:00"
+  },
+  "Angry Birds - La grande envolée": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Classe Libre": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Kimi no Iro": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "La Guerre des centimes": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Le Facteur Humain": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Les Jours d’après": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Les Nouvelles Mésaventures de Cliff Booth": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Love Bite": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Objet a": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Ray Gunn": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "The Baltimorons - Noël à Baltimore": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
+  },
+  "Zodiac Killer Project": {
+    "user_rating": null,
+    "press_rating": null,
+    "updated_at": "2026-12-15T03:06:02.426714+00:00"
   }
 }
