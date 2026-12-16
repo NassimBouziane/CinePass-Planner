@@ -45,7 +45,7 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Aftersun": {
-    "user_rating": 3.7,
+    "user_rating": 3.8,
     "press_rating": 4.0,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -175,8 +175,8 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Blade Runner": {
-    "user_rating": 3.9,
-    "press_rating": 3.6,
+    "user_rating": 4.2,
+    "press_rating": 3.8,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Blow Out": {
@@ -1245,7 +1245,7 @@
     "updated_at": "2026-10-16T15:07:17.636810+00:00"
   },
   "Le Cercle des poètes disparus": {
-    "user_rating": 4.4,
+    "user_rating": 4.3,
     "press_rating": 4.0,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -1711,7 +1711,7 @@
   },
   "Memories of Murder": {
     "user_rating": 4.3,
-    "press_rating": 4.4,
+    "press_rating": 4.3,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Meurtres en cascade": {
@@ -2276,7 +2276,7 @@
   },
   "Soundtrack to a Coup d'État": {
     "user_rating": 4.3,
-    "press_rating": 4.1,
+    "press_rating": 4.0,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Souraya Mon Amour": {
@@ -2760,7 +2760,7 @@
     "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Phantom of the paradise": {
-    "user_rating": 4.1,
+    "user_rating": 4.0,
     "press_rating": null,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -2777,7 +2777,7 @@
   "After Hours": {
     "user_rating": 3.9,
     "press_rating": null,
-    "updated_at": "2026-12-09T06:18:57.189508+00:00"
+    "updated_at": "2026-12-16T08:18:06.933283+00:00"
   },
   "Pat Garrett et Billy le Kid": {
     "user_rating": 3.9,
@@ -2877,7 +2877,7 @@
   "Si tu tends l'oreille": {
     "user_rating": 4.1,
     "press_rating": 4.5,
-    "updated_at": "2026-12-09T06:18:57.189508+00:00"
+    "updated_at": "2026-12-16T08:18:06.933283+00:00"
   },
   "Rebelle": {
     "user_rating": 3.8,
@@ -3070,7 +3070,7 @@
     "updated_at": "2026-10-20T09:38:12.554316+00:00"
   },
   "Suspiria": {
-    "user_rating": 2.7,
+    "user_rating": 3.7,
     "press_rating": 2.6,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -3197,7 +3197,7 @@
   "Hope": {
     "user_rating": 3.5,
     "press_rating": 4.1,
-    "updated_at": "2026-12-09T06:18:57.189508+00:00"
+    "updated_at": "2026-12-16T08:18:06.933283+00:00"
   },
   "Jíkuri": {
     "user_rating": null,
@@ -3282,7 +3282,7 @@
   "Peking Opera Blues": {
     "user_rating": 3.8,
     "press_rating": null,
-    "updated_at": "2026-12-09T06:18:57.189508+00:00"
+    "updated_at": "2026-12-16T08:18:06.933283+00:00"
   },
   "Sweetheart": {
     "user_rating": null,
@@ -3317,7 +3317,7 @@
   "Gabin": {
     "user_rating": 4.0,
     "press_rating": 4.0,
-    "updated_at": "2026-12-09T06:18:57.189508+00:00"
+    "updated_at": "2026-12-16T08:18:06.933283+00:00"
   },
   "Ma toute petite école": {
     "user_rating": 3.9,
@@ -4225,7 +4225,7 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "L'Affaire Marie-Claire": {
-    "user_rating": 4.2,
+    "user_rating": 4.1,
     "press_rating": 3.2,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -4235,7 +4235,7 @@
     "updated_at": "2026-12-01T15:11:41.187006+00:00"
   },
   "Le Merveilleux hiver de Tom le chat": {
-    "user_rating": 3.3,
+    "user_rating": 3.2,
     "press_rating": 3.3,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -4565,7 +4565,7 @@
     "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "L'Idéaliste": {
-    "user_rating": 3.2,
+    "user_rating": 3.7,
     "press_rating": null,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -5110,7 +5110,7 @@
     "updated_at": "2026-11-10T07:13:14.621419+00:00"
   },
   "Le Sabre des gardiens": {
-    "user_rating": 3.8,
+    "user_rating": 3.7,
     "press_rating": 3.7,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -5256,7 +5256,7 @@
   },
   "Marie Antoinette": {
     "user_rating": 3.3,
-    "press_rating": 4.1,
+    "press_rating": 4.0,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Dune : Deuxième Partie": {
@@ -5600,7 +5600,7 @@
     "updated_at": "2026-12-15T17:52:27.479768+00:00"
   },
   "Pola X": {
-    "user_rating": 2.7,
+    "user_rating": 2.6,
     "press_rating": 2.9,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
@@ -6361,7 +6361,7 @@
   },
   "Astérix - Le Royaume de Nubie": {
     "user_rating": 3.7,
-    "press_rating": 3.2,
+    "press_rating": 3.1,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "BOLIVIE, Les racines de la Terre-Mère": {
@@ -6541,7 +6541,7 @@
   },
   "Paper Tiger": {
     "user_rating": 3.9,
-    "press_rating": 4.4,
+    "press_rating": 4.3,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Promised Spaces": {
@@ -6810,8 +6810,8 @@
     "updated_at": "2026-11-24T09:39:44.717222+00:00"
   },
   "House": {
-    "user_rating": 3.6,
-    "press_rating": 2.9,
+    "user_rating": 3.5,
+    "press_rating": 3.5,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "2046": {
@@ -7230,8 +7230,8 @@
     "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Michael": {
-    "user_rating": 4.4,
-    "press_rating": 3.3,
+    "user_rating": 4.0,
+    "press_rating": 2.4,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Guy": {
@@ -7310,7 +7310,7 @@
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Furyo": {
-    "user_rating": 4.1,
+    "user_rating": 3.8,
     "press_rating": 3.3,
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
