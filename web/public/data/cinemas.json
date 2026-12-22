@@ -145,6 +145,7 @@
     "formats": [
       "3D",
       "Dolby Atmos",
+      "Dolby Atmos 3D",
       "Standard"
     ]
   },
@@ -489,6 +490,7 @@
       "3D",
       "4DX",
       "4DX 3D",
+      "Dolby Atmos",
       "Standard"
     ]
   },
