@@ -427,7 +427,7 @@
   "Des jours et des nuits dans la forêt": {
     "user_rating": 4.0,
     "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Deux ou trois choses que je sais d'elle": {
     "user_rating": 2.7,
@@ -552,7 +552,7 @@
   "Everybody Digs Bill Evans": {
     "user_rating": 3.6,
     "press_rating": 3.6,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Eyes Wide Shut": {
     "user_rating": 3.7,
@@ -582,7 +582,7 @@
   "Fenêtre sur cour": {
     "user_rating": 4.4,
     "press_rating": 3.9,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Festival du film libanais de France - Courts métrages #1": {
     "user_rating": null,
@@ -667,7 +667,7 @@
   "Hair, Paper, Water...": {
     "user_rating": 3.8,
     "press_rating": 3.6,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Happiness Therapy": {
     "user_rating": 3.8,
@@ -947,7 +947,7 @@
   "L'Inconnue": {
     "user_rating": 2.7,
     "press_rating": 3.6,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "L'Invitation": {
     "user_rating": 3.3,
@@ -2736,13 +2736,13 @@
   },
   "Le Fabuleux destin d'Amélie Poulain": {
     "user_rating": 4.0,
-    "press_rating": 4.3,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "press_rating": 4.4,
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Boogie Nights": {
     "user_rating": 3.8,
     "press_rating": 3.5,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Nos années sauvages": {
     "user_rating": 3.8,
@@ -3847,7 +3847,7 @@
   "Gremlins": {
     "user_rating": 4.0,
     "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Arrebato": {
     "user_rating": 2.8,
@@ -4055,9 +4055,9 @@
     "updated_at": "2026-10-27T04:56:47.849490+00:00"
   },
   "West Side Story": {
-    "user_rating": 4.1,
-    "press_rating": 4.5,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "user_rating": 4.0,
+    "press_rating": 4.0,
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Bodyguard": {
     "user_rating": 3.5,
@@ -4132,7 +4132,7 @@
   "Barça Zou": {
     "user_rating": 3.5,
     "press_rating": 3.4,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Cattle Run": {
     "user_rating": null,
@@ -4316,8 +4316,8 @@
   },
   "Roma Elastica": {
     "user_rating": null,
-    "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "press_rating": 3.3,
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Sacrée Frousse": {
     "user_rating": null,
@@ -4482,7 +4482,7 @@
   "Mysterious Skin": {
     "user_rating": 4.0,
     "press_rating": 4.5,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Ghost Dog: la voie du samourai": {
     "user_rating": 3.8,
@@ -4582,7 +4582,7 @@
   "Monsieur Klein": {
     "user_rating": 3.9,
     "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "L'Aurore": {
     "user_rating": 4.1,
@@ -4712,7 +4712,7 @@
   "A bittersweet life": {
     "user_rating": 4.0,
     "press_rating": 3.5,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Les Fils de l'homme": {
     "user_rating": 4.0,
@@ -4735,9 +4735,9 @@
     "updated_at": "2026-11-24T09:39:44.888079+00:00"
   },
   "Trois couleurs - Rouge": {
-    "user_rating": 3.6,
+    "user_rating": 3.7,
     "press_rating": 3.4,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Pusher 2 - Du sang sur les mains": {
     "user_rating": 3.8,
@@ -5162,7 +5162,7 @@
   "Nina Roza": {
     "user_rating": 3.4,
     "press_rating": 3.1,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Peppa fête Noël": {
     "user_rating": 2.4,
@@ -5562,7 +5562,7 @@
   "La Faille": {
     "user_rating": 3.0,
     "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Le Retour du projectionniste": {
     "user_rating": 3.6,
@@ -6237,7 +6237,7 @@
   "Flow, le chat qui n’avait plus peur de l’eau": {
     "user_rating": 4.2,
     "press_rating": 4.3,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "L'Année dernière à Marienbad": {
     "user_rating": 3.4,
@@ -6302,7 +6302,7 @@
   "Premier Contact": {
     "user_rating": 4.1,
     "press_rating": 4.1,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Un Violon sur le toit": {
     "user_rating": 3.7,
@@ -7122,7 +7122,7 @@
   "Mariage au goût d'orange": {
     "user_rating": 3.2,
     "press_rating": 3.9,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Merci d'être venu": {
     "user_rating": 3.9,
@@ -7860,9 +7860,9 @@
     "updated_at": "2026-12-15T17:52:27.479768+00:00"
   },
   "La La Land": {
-    "user_rating": 4.2,
+    "user_rating": 4.3,
     "press_rating": 4.4,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Casino Royale": {
     "user_rating": 4.0,
@@ -7912,7 +7912,7 @@
   "Balto chien-loup, héros des neiges": {
     "user_rating": 3.8,
     "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Ponyo sur la falaise": {
     "user_rating": 4.1,
@@ -8042,7 +8042,7 @@
   "Winter Break": {
     "user_rating": 4.1,
     "press_rating": 3.8,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Le Chant du Missouri": {
     "user_rating": 3.9,
@@ -8072,7 +8072,7 @@
   "Deep End": {
     "user_rating": 3.9,
     "press_rating": 4.9,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "La Bête humaine": {
     "user_rating": 3.8,
@@ -8082,7 +8082,7 @@
   "La Règle du jeu": {
     "user_rating": 4.0,
     "press_rating": 5.0,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Taxi Téhéran": {
     "user_rating": 3.5,
@@ -8092,7 +8092,7 @@
   "Le Carrosse d'or": {
     "user_rating": 3.9,
     "press_rating": 4.5,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Quand la ville dort": {
     "user_rating": 4.1,
@@ -8272,12 +8272,12 @@
   "Mauvais sang": {
     "user_rating": 3.8,
     "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Boy Meets Girl": {
     "user_rating": 3.3,
     "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Scum": {
     "user_rating": 2.9,
@@ -8307,7 +8307,7 @@
   "Blade Runner 2049": {
     "user_rating": 3.9,
     "press_rating": 3.6,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Le Goût de la cerise": {
     "user_rating": 3.7,
@@ -8332,7 +8332,7 @@
   "8 femmes": {
     "user_rating": 3.4,
     "press_rating": 4.2,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "9 Temples vers le ciel": {
     "user_rating": null,
@@ -8365,9 +8365,9 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Avengers: Doomsday": {
-    "user_rating": 3.1,
+    "user_rating": 3.0,
     "press_rating": 2.3,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Bloody Tennis": {
     "user_rating": null,
@@ -8415,9 +8415,9 @@
     "updated_at": "2026-12-08T11:00:47.438184+00:00"
   },
   "Dune : Troisième partie": {
-    "user_rating": 4.2,
+    "user_rating": 4.1,
     "press_rating": 3.9,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Femmes d'Aubervilliers": {
     "user_rating": null,
@@ -8442,7 +8442,7 @@
   "I'm Still Kind of a Daydreamer": {
     "user_rating": 3.4,
     "press_rating": 2.8,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Imposters": {
     "user_rating": null,
@@ -8457,7 +8457,7 @@
   "Je vois des immeubles tomber comme la foudre": {
     "user_rating": 3.8,
     "press_rating": 3.7,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Jusqu'au bateau": {
     "user_rating": null,
@@ -8492,7 +8492,7 @@
   "Le Père Noël est une ordure": {
     "user_rating": 4.1,
     "press_rating": null,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "Le Voyage d'Ousman Umar": {
     "user_rating": null,
@@ -8507,7 +8507,7 @@
   "Là où l'herbe est plus verte": {
     "user_rating": 3.8,
     "press_rating": 3.2,
-    "updated_at": "2026-12-15T17:52:27.479768+00:00"
+    "updated_at": "2026-12-22T20:07:09.721400+00:00"
   },
   "L’Homme qui s’envola": {
     "user_rating": null,
