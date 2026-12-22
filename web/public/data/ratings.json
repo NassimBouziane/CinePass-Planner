@@ -270,8 +270,8 @@
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
   "Casino": {
-    "user_rating": 4.1,
-    "press_rating": 3.9,
+    "user_rating": 4.3,
+    "press_rating": 4.4,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
   "Certains l'aiment chaud": {
@@ -285,7 +285,7 @@
     "updated_at": "2026-12-15T03:06:02.426714+00:00"
   },
   "Chantons sous la pluie": {
-    "user_rating": 4.4,
+    "user_rating": 4.3,
     "press_rating": 4.8,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
@@ -1395,8 +1395,8 @@
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Le Parrain": {
-    "user_rating": 4.5,
-    "press_rating": 4.7,
+    "user_rating": 4.6,
+    "press_rating": 4.6,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
   "Le Petit monde de Leo: 5 contes de Lionni": {
@@ -1921,7 +1921,7 @@
   },
   "Papa où t'es ?": {
     "user_rating": 4.3,
-    "press_rating": 3.2,
+    "press_rating": 3.1,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
   "Paprika": {
@@ -2040,7 +2040,7 @@
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Quand passent les cigognes": {
-    "user_rating": 4.4,
+    "user_rating": 4.3,
     "press_rating": 4.2,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
@@ -3240,7 +3240,7 @@
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
   "Leaving Amerika": {
-    "user_rating": 3.1,
+    "user_rating": 3.0,
     "press_rating": 3.0,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
@@ -3405,7 +3405,7 @@
     "updated_at": "2026-10-27T04:56:47.849235+00:00"
   },
   "La Famille Addams": {
-    "user_rating": 2.9,
+    "user_rating": 3.8,
     "press_rating": 2.7,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
@@ -6175,7 +6175,7 @@
     "updated_at": "2026-12-16T02:10:05.620225+00:00"
   },
   "Ad Astra": {
-    "user_rating": 3.3,
+    "user_rating": 3.2,
     "press_rating": 4.4,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
@@ -7560,8 +7560,8 @@
     "updated_at": "2026-12-01T15:11:40.942412+00:00"
   },
   "Le Procès": {
-    "user_rating": 3.9,
-    "press_rating": 4.4,
+    "user_rating": 3.7,
+    "press_rating": 5.0,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
   "Jessica Forever": {
@@ -8245,7 +8245,7 @@
     "updated_at": "2026-12-08T11:00:47.272416+00:00"
   },
   "Le Président": {
-    "user_rating": 4.0,
+    "user_rating": 4.1,
     "press_rating": 3.7,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
@@ -8715,8 +8715,8 @@
     "updated_at": "2026-12-15T03:06:02.250665+00:00"
   },
   "Rendez-vous": {
-    "user_rating": 2.8,
-    "press_rating": null,
+    "user_rating": 4.3,
+    "press_rating": 4.0,
     "updated_at": "2026-12-22T06:42:45.042004+00:00"
   },
   "Control": {
